@@ -1,76 +1,95 @@
-﻿# Windows Cleaner 2.0
+<div align="center">
 
-Herramienta local de diagnostico y mantenimiento para Windows, desarrollada en PowerShell con una interfaz grafica basada en Windows Forms.
+<!-- Banner animado -->
 
-## Caracteristicas
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050507,50:66000c,100:ff2442&height=165&section=header&text={{PROJECT_NAME}}&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc={{PROJECT_DESCRIPTION_URL_ENCODED}}&descAlignY=62&descSize=17" width="100%" alt="{{PROJECT_NAME}} banner"/>
 
-- Diagnostico de hardware: procesador, memoria y almacenamiento.
-- Consulta del estado reportado por Windows para las unidades.
-- Monitor de procesos y consumo de memoria.
-- Consulta de programas configurados para iniciar con Windows.
-- Limpieza controlada de archivos temporales del usuario.
-- Generacion de informes del sistema.
-- Interfaz grafica y menu de consola.
+<!-- Dragón rojo -->
 
-## Requisitos
+<img src="https://devnull-red.github.io/assets/kali-dragon.png" width="120" alt="Kali Dragon Red"/>
 
-- Windows 10 u 11.
-- Windows PowerShell 5.1 o posterior.
-- .NET Framework y Windows Forms disponibles en el sistema.
-- Permisos de usuario para consultar la informacion del equipo. Algunas consultas pueden mostrar informacion limitada segun los permisos.
+<br/>
 
-## Ejecucion
+<!-- Badges -->
 
-Desde la carpeta del proyecto, abre Windows PowerShell y ejecuta:
+<p>
+  <a href="https://devnull-red.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-devnull--red.github.io-ff2442?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://github.com/devnull-red">
+    <img src="https://img.shields.io/badge/Author-devnull--red-050507?style=for-the-badge&logo=github&logoColor=ff2442" alt="Author"/>
+  </a>
+  <img src="{{BADGE_1_URL}}" alt="{{BADGE_1_NAME}}"/>
+  <img src="{{BADGE_2_URL}}" alt="{{BADGE_2_NAME}}"/>
+</p>
 
-```powershell
-.\WindowsCleaner.ps1
+</div>
+
+---
+
+## `01 //` Descripción
+
+```zsh
+┌──(devnull㉿red)-[~/{{PROJECT_FOLDER}}] └─$ cat info.sh
+tool="{{PROJECT_NAME}}"
+type="{{PROJECT_TYPE}}"
+language="{{PROJECT_LANGUAGE}}"
+version="{{PROJECT_VERSION}}"
 ```
 
-Para abrir la interfaz grafica:
+{{PROJECT_OVERVIEW}}
 
-```powershell
-.\interface\WindowsCleanerGUI.ps1
+{{PROJECT_PURPOSE}}
+
+---
+
+## `02 //` Características
+
+- **{{FEATURE_1_NAME}}:** {{FEATURE_1_DESCRIPTION}}
+- **{{FEATURE_2_NAME}}:** {{FEATURE_2_DESCRIPTION}}
+- **{{FEATURE_3_NAME}}:** {{FEATURE_3_DESCRIPTION}}
+- **{{FEATURE_4_NAME}}:** {{FEATURE_4_DESCRIPTION}}
+- **{{FEATURE_5_NAME}}:** {{FEATURE_5_DESCRIPTION}}
+
+---
+
+## `03 //` Cómo se usa
+
+{{USAGE_INTRODUCTION}}
+
+```{{COMMAND_LANGUAGE}}
+{{MAIN_EXECUTION_COMMAND}}
 ```
 
-Si la politica de ejecucion local impide iniciar el script, consulta primero la politica de tu equipo y aplica un metodo autorizado por tu organizacion. No desactives permanentemente las protecciones de PowerShell.
+Opciones disponibles:
 
-## Seguridad y alcance
+- `{{OPTION_1}}`: {{OPTION_1_DESCRIPTION}}.
+- `{{OPTION_2}}`: {{OPTION_2_DESCRIPTION}}.
+- `{{OPTION_3}}`: {{OPTION_3_DESCRIPTION}}.
 
-- La limpieza esta limitada a archivos del directorio temporal del usuario que cumplan la antiguedad configurada por el programa.
-- La operacion de limpieza requiere confirmacion.
-- No desactiva Windows Defender ni servicios del sistema.
-- No elimina procesos esenciales ni modifica programas de inicio.
-- Los datos de salud del disco dependen de la informacion que Windows expone; no equivalen a un diagnostico SMART completo.
-- El tiempo de CPU mostrado por el monitor de procesos es tiempo acumulado, no un porcentaje instantaneo.
-- Los elementos de inicio representan entradas configuradas, no necesariamente procesos que esten ejecutandose.
-
-## Estado de esta version
-
-Version de preparacion: `2.0.0-beta.1`.
-
-Esta compilacion se prepara para pruebas y revision. Antes de considerarla estable, se debe completar una prueba controlada de limpieza, validar la interfaz y los modulos en otra computadora Windows y revisar los resultados. La comprobacion automatica de sintaxis no sustituye esas pruebas.
-
-## Estructura
+### Ejemplo de salida
 
 ```text
-WindowsCleaner2/
-|-- interface/
-|   `-- WindowsCleanerGUI.ps1
-|-- modules/
-|   |-- Hardware.ps1
-|   |-- Processes.ps1
-|   |-- Startup.ps1
-|   |-- Cleanup.ps1
-|   `-- Reports.ps1
-|-- reports/
-|-- WindowsCleaner.ps1
-|-- README.md
-|-- CHANGELOG.md
-|-- VERSION
-`-- .gitignore
+{{OUTPUT_EXAMPLE}}
 ```
 
-## Uso responsable
+---
 
-Utiliza la herramienta en equipos propios o en equipos para los que tengas autorizacion. Revisa siempre la informacion que se va a eliminar antes de confirmar una limpieza.
+## `04 //` Cómo lo hice
+
+1. **Preparación del entorno:** {{STEP_1_DESCRIPTION}}
+2. **Desarrollo principal:** {{STEP_2_DESCRIPTION}}
+3. **Implementación:** {{STEP_3_DESCRIPTION}}
+4. **Validación y pruebas:** {{STEP_4_DESCRIPTION}}
+
+---
+
+## `05 //` Aviso Legal
+
+{{LEGAL_NOTICE}}
+
+---
+
+<!-- Footer animado -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2442,50:66000c,100:050507&height=95&section=footer" width="100%" alt="Footer"/>
