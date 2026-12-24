@@ -1,0 +1,23 @@
+﻿# Respaldos y resultados locales
+backups/
+reports/*
+!reports/.gitkeep
+
+# Distribuciones generadas
+dist/
+
+# Archivos temporales y registros
+*.log
+*.tmp
+*.bak
+*.old
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
